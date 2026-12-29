@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NikFlix</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="navbar">
+    <a href="#" class="logo" data-view="home">NIKFLIX</a>
+    <nav>
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="tv">TV Shows</button>
+      <button class="nav-link" data-view="movie">Movies</button>
+      <button class="nav-link" data-view="list">My List</button>
+    </nav>
+    <input type="search" id="search" placeholder="🔍 Titles or genres" aria-label="Search titles or genres">
+    <div class="avatar" title="Your profile">N</div>
+  </header>
+
+  <section id="hero">
+    <div class="hero-text">
+      <h1 id="heroTitle"></h1>
+      <p id="heroMeta"></p>
+      <p id="heroDesc"></p>
+      <button class="btn light" id="heroPlay">▶ Play</button>
+      <button class="btn" id="heroInfo">ⓘ More Info</button>
+    </div>
+  </section>
+
+  <main>
+    <div id="filters" aria-label="Filter by genre"></div>
+    <div id="content"></div>
+  </main>
+
+  <footer>NikFlix is a student learning project. Trailers are placeholder videos.</footer>
+
+  <!-- Details and trailer popup -->
+  <dialog id="modal">
+    <button class="close" aria-label="Close">✕</button>
+    <video id="video" controls loop muted playsinline></video>
+    <div id="banner"></div>
+    <div class="modal-body">
+      <h2 id="mTitle"></h2>
+      <p id="mMeta"></p>
+      <p id="mDesc"></p>
+      <button class="btn light" id="mPlay">▶ Play</button>
+      <button class="btn" id="mList"></button>
+    </div>
+  </dialog>
+
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
